@@ -15,5 +15,10 @@ If your language is currently unsupported, feel free to translate the languages 
 See also [the translation support topic at phpBB.com](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support/topic/198661)
 ## I found a bug or want a new feature. What should I do?
 Please report any bug or feature request in the [issue tracker at github](https://github.com/canonknipser/imthumbnailer/issues) - it makes it easier to have them all at the same site. Before opening a new ticket, please check if there is already a ticket with the same issue.
-If you have problems to use the bug tracker at github, feel free to [open a topic in the support forum](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support); I will open a bug tracker report for you.
+
+If you have problems using the bug tracker at github, feel free to [open a topic in the support forum](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support); I will open a bug tracker report for you.
 ## How do I install IMagick library?
+The php ImageMagick library should be installed together with other php libraries by your host. If the installation of ImageMagick Thumbnailer is denied because of the missing ImageMagick library, you need to contact your host and ask him to install that library for your account.
+As this library only provides a interface to the ImageMagick program, ImageMagick also needs to be installed on your server (which should be standard nowadays with common hosting plans).
+
+If you host the server by your own, you should be able to install the library by using [pecl as described here](http://php.net/manual/en/imagick.installation.php). If you are not able to install this extension, please don't ask me how to do, because I'm not a server setup specialist.
