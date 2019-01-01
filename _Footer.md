@@ -1,0 +1,1 @@
+imthumbnailer is written by Frank Jakobs (canonknipser) as a extension for phpBB, a popular open source bulletin system
