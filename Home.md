@@ -1,2 +1,3 @@
 Welcome to the imthumbnailer wiki!
-[FAQ](FAQ)
+
+[Frequently Asked Questions](FAQ)
