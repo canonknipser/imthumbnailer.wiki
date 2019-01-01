@@ -1,0 +1,19 @@
+# Frequently asked questions
+## Why is the translation for language [xx] not included?
+I decided not to include other languages than **en** (british english) and **de** (german) into this extension.
+Those two languages are included because
+* en is required by the validation policy of pphBB
+* de is my mother language and therefore I don't need a translator 
+Other languages will not be included. This is mainly because I can't provide support for those translations by myself, and having them in the main package means I have to wait with submitting a new release to cdb until all translators have finished their work or drop languages again when they are not translated in a reasonable time after finishing the release candidate. 
+
+See also [the translation support topic at phpBB.com](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support/topic/198661)
+## Where do I find translations for my language?
+[Look here for a list of current translations](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support/topic/198661).
+
+If your language is currently unsupported, feel free to translate the languages files found in "language/en" to your designated language and attach them to a topic in the [Support forum of ImageMagick Thumbnailer](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support). Please create a new topic for every language to make it easier to identify the appropriate translation for other users.
+ 
+See also [the translation support topic at phpBB.com](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support/topic/198661)
+## I found a bug or want a new feature. What should I do?
+Please report any bug or feature request in the [issue tracker at github](https://github.com/canonknipser/imthumbnailer/issues) - it makes it easier to have them all at the same site. Before opening a new ticket, please check if there is already a ticket with the same issue.
+If you have problems to use the bug tracker at github, feel free to [open a topic in the support forum](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support); I will open a bug tracker report for you.
+## How do I install IMagick library?
