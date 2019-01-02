@@ -1,9 +1,10 @@
-<a name="internal-top"></a>
+<a name="top"></a>
 # Frequently asked questions
 
 [[Why is the translation for language **xx** not included?|#faq-01]]
 
-[Goto Top](top)
+[[Goto top|#top]]
+
 <a name="faq-01"></a>
 ## Why is the translation for language [xx] not included?
 I decided not to include other languages than **en** (british english) and **de** (german) into this extension.
@@ -14,7 +15,7 @@ Other languages will not be included. This is mainly because I can't provide sup
 
 See also [the translation support topic at phpBB.com](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support/topic/198661)
 
-[[Goto top|#internal-top]]
+[[Goto top|#top]]
 ## Where do I find translations for my language?
 [Look here for a list of current translations](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support/topic/198661).
 
