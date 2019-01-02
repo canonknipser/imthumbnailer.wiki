@@ -1,10 +1,10 @@
 [[top|internal-top]]
 # Frequently asked questions
-[[Why is the translation for language **xx** not included?|(faq-01]]
+[[Why is the translation for language **xx** not included?|faq-01]]
 
 [Goto Top](top)
 ## Why is the translation for language [xx] not included?
-[[faq-01]] I decided not to include other languages than **en** (british english) and **de** (german) into this extension.
+[faq-01] I decided not to include other languages than **en** (british english) and **de** (german) into this extension.
 Those two languages are included because
 * en is required by the validation policy of pphBB
 * de is my mother language and therefore I don't need a translator 
