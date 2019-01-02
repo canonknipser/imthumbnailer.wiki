@@ -1,9 +1,9 @@
 # <a name="top"></a> Frequently asked questions
 
-[Why is the translation for language xx not included?](#faq-01)
-[Where do I find translations for my language?](#faq-02)
-[I found a bug or want a new feature. What should I do?](#faq-03)
-[How do I install IMagick library?](#faq-04)
+* [Why is the translation for language xx not included?](#faq-01)
+* [Where do I find translations for my language?](#faq-02)
+* [I found a bug or want a new feature. What should I do?](#faq-03)
+* [How do I install IMagick library?](#faq-04)
 
 [Goto top](#top)
 
