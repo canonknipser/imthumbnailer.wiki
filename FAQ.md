@@ -1,9 +1,11 @@
 <a name="internal-top"></a>
 # Frequently asked questions
+
 [[Why is the translation for language **xx** not included?|#faq-01]]
 
 [Goto Top](top)
-<a name="faq-01"></a>## Why is the translation for language [xx] not included?
+<a name="faq-01"></a>
+## Why is the translation for language [xx] not included?
 I decided not to include other languages than **en** (british english) and **de** (german) into this extension.
 Those two languages are included because
 * en is required by the validation policy of pphBB
