@@ -1,6 +1,6 @@
 [[top|internal-top]]
 # Frequently asked questions
-[Why is the translation for language **xx** not included?](faq-01)
+[[Why is the translation for language **xx** not included?|(faq-01]]
 
 [Goto Top](top)
 ## Why is the translation for language [xx] not included?
