@@ -21,5 +21,5 @@ So I decided to create a extension which brings back the functionality using Ima
 ## [Requirements](Requirements)
 ## [Features](Features)
 ## [Installation](Installation)
-## [recent Changes](Recent-Changes)
+## [Recent Changes](Recent-Changes)
 ## [Frequently Asked Questions](FAQ)
