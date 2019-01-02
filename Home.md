@@ -13,29 +13,13 @@ So, the only way to create image thumbnails remaining was using the GD library, 
 So I decided to create a extension which brings back the functionality using ImageMagick without opening the vulnerability again.
 
 
-
-## Installation
-
-Copy the extension to phpBB/ext/canonknipser/imthumbnailer
-
-Go to "ACP" > "Customise" > "Extensions" and enable the "ImageMagick Thumbnailer" extension.
-
 ## License
 
-[GPLv2](license.txt)
+[GPLv2](https://github.com/canonknipser/imthumbnailer/blob/master/license.txt)
 
-## recent Changes
-
-please visit the [Changelog](CHANGELOG.md) for a complete list of Changes 
-
-### 1.0.1
-
-- Improved error handling
-- validation issues fixed
-- rotate thumbnails according to their exif information 
-
-### 1.0.0
-
-- Initial Version
-
-[Frequently Asked Questions](FAQ)
+# Table of content
+## [Requirements](Requirements)
+## [Features](Features)
+## [Installation](Installation)
+## [recent Changes](Recent-Changes)
+## [Frequently Asked Questions](FAQ)
