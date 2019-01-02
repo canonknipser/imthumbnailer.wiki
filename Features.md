@@ -1,0 +1,3 @@
+- Uses the php library IMagick instead of the command line version of ImageMagick
+- You can control the image quality of the generated thumbnail via acp setting page
+- Thumbnails are rotated using the orientation information of the original image
