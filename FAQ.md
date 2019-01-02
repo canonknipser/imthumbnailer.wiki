@@ -1,9 +1,9 @@
-[[top|internal-top]]
+<a name="internal-top"></a>
 # Frequently asked questions
 [[Why is the translation for language **xx** not included?|faq-01]]
 
 [Goto Top](top)
-## Why is the translation for language [xx] not included?
+<a name="faq-01"></a>## Why is the translation for language [xx] not included?
 [faq-01] I decided not to include other languages than **en** (british english) and **de** (german) into this extension.
 Those two languages are included because
 * en is required by the validation policy of pphBB
@@ -11,6 +11,7 @@ Those two languages are included because
 Other languages will not be included. This is mainly because I can't provide support for those translations by myself, and having them in the main package means I have to wait with submitting a new release to cdb until all translators have finished their work or drop languages again when they are not translated in a reasonable time after finishing the release candidate. 
 
 See also [the translation support topic at phpBB.com](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support/topic/198661)
+[[Goto top|internal-top]]
 ## Where do I find translations for my language?
 [Look here for a list of current translations](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support/topic/198661).
 
