@@ -3,16 +3,16 @@ ImageMagick Thumbnailer is a tool to create thumbnails for image attachments in 
 
 ## Why was this software created
 
-In phpBB versions prior to 3.2.4, Thumbnails could be created in two different ways:
-1. using the php library GD, which is commonly part of a basis php installation
-2. using a external program called ImageMagick, which is also very often preinstalled on most web servers
+In phpBB versions prior to 3.2.4, thumbnails for images could be created in two different ways:
+1. as preferred method, using a external program called ImageMagick, which is very often preinstalled on most web servers
+2. as a fallback method, using the php library GD, which is commonly part of a basis php installation
+
+In phpBB version 3.2.4, the support for external called programs was dropped because of a critical vulnerability [as described in this article](https://www.phpbb.com/community/viewtopic.php?f=14&t=2492206). 
+So, the only way to create image thumbnails remaining was using the GD library, but the generated thumbnail have a poorer quality and are lacking all meta informations (eg. exif data).
+
+So I decided to create a extension which brings back the functionality using ImageMagick without opening the vulnerability again.
 
 
-
-## Features
-
-- Uses the php library IMagick instead of the command line version of ImageMagick
-- You can control the image quality of the generated thumbnail via acp setting page
 
 ## Installation
 
