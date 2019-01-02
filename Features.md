@@ -1,3 +1,5 @@
 - Uses the php library IMagick instead of the command line version of ImageMagick
 - You can control the image quality of the generated thumbnail via acp setting page
 - Thumbnails are rotated using the orientation information of the original image
+- If there are any errors during creating of a thumbnail, the errors are reported in the admin log visible in the acp
+- When a error appears, the thumbnail is not generated from this extension and phpBB will try to generate a thumbnail using the GD library 
