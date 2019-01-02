@@ -10,7 +10,7 @@ In phpBB versions prior to 3.2.4, thumbnails for images could be created in two 
 In phpBB version 3.2.4, the support for external called programs was dropped because of a critical vulnerability [as described in this article](https://www.phpbb.com/community/viewtopic.php?f=14&t=2492206). 
 So, the only way to create image thumbnails remaining was using the GD library, but the generated thumbnail have a poorer quality and are lacking all meta informations (eg. exif data).
 
-So I decided to create a extension which brings back the functionality using ImageMagick without opening the vulnerability again.
+So I decided to create a extension which brings back the functionality using ImageMagick without opening the vulnerability again. There is also a number of improvements which are described on the [Features](Features) page
 
 
 ## License
