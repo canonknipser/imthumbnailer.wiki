@@ -1,0 +1,1 @@
+Once this extension is verified by the phpBB extension team, you can download it from the [extension area at phpBB.com](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/). In the meantime, you will find it in the [download area](https://download.canonknipser.com/) of my [extension's homepage](http://canonknipser.com/).
