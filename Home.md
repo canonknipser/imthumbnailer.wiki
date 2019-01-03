@@ -20,6 +20,7 @@ So I decided to create a extension which brings back the functionality using Ima
 # Table of content
 ## [Requirements](Requirements)
 ## [Features](Features)
+## [Download](Download)
 ## [Installation](Installation)
 ## [Recent Changes](Recent-Changes)
 ## [Frequently Asked Questions](FAQ)
