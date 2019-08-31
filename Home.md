@@ -15,7 +15,7 @@ So I decided to create a extension which brings back the functionality using Ima
 
 ## License
 
-[GPLv2](https://github.com/canonknipser/imthumbnailer/blob/master/license.txt)
+[GPLv2](https://github.com/canonknipser/imthumbnailer/blob/master/canonknipser/imthumbnailer/license.txt)
 
 # Table of content
 ## [Requirements](Requirements)
