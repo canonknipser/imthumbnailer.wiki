@@ -4,6 +4,7 @@
 * [Where do I find translations for my language?](#faq-02)
 * [I found a bug or want a new feature. What should I do?](#faq-03)
 * [How do I install IMagick library?](#faq-04)
+  * [Installing Webhost Manager and CPanel](#faq-04a)
 
 [Goto top](#top)
 
@@ -38,5 +39,10 @@ The php ImageMagick library should be installed together with other php librarie
 As this library only provides a interface to the ImageMagick program, ImageMagick also needs to be installed on your server (which should be standard nowadays with common hosting plans).
 
 If you host the server by your own, you should be able to install the library by using [pecl as described here](http://php.net/manual/en/imagick.installation.php). If you are not able to install this extension, please don't ask me how to do, because I'm not a server setup specialist.
+
+### <a name="faq-04a"></a> Installing ImageMagick using Webhost Mangager and CPanel
+If your host offers Webhost Manager and CPanel, you may find [this instruction](https://www.phpbb.com/customise/db/extension/imagemagick_thumbnailer/support/topic/207476) useful
+
+Thanks to [thecoalman](url=https://www.phpbb.com/community/memberlist.php?mode=viewprofile&u=156933) for this instructions
 
 [Goto top](#top)
